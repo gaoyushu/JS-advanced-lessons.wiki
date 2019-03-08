@@ -1,13 +1,13 @@
 ---
 ## Contents
-* [JS概述](#js概述)
-* [chrome调试](#chrome调试)  
+* [1.1 JS概述](#1.1-js概述)
+* [1.2 chrome调试](#1.2-chrome调试)  
 ---
-### JS概述
+### 1.1 JS概述
 浏览器脚本语言标准ECMAScript
 
 ---
-### chrome调试
+### 1.2 chrome调试
 Chrome中快捷键操作  
 Fn+F12 -> view in browser  
 console  
