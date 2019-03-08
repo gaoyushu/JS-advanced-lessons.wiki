@@ -1,7 +1,7 @@
 ---
 ## Contents
-* [1.1 JS概述](#1.1-js概述)
-* [1.2 chrome调试](#1.2-chrome调试)  
+* [1.1 JS概述](#1.1 js概述)
+* [1.2 chrome调试](#1.2 chrome调试)  
 ---
 ### 1.1 JS概述
 浏览器脚本语言标准ECMAScript
